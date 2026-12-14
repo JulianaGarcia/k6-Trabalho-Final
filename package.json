@@ -1,0 +1,10 @@
+{
+  "name": "k6-ecommerce-performance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Testes de performance K6 para a E-commerce Performance Lab API",
+  "scripts": {
+    "test:smoke": "k6 run tests/smoke.test.js",
+    "test": "K6_WEB_DASHBOARD=true K6_WEB_DASHBOARD_EXPORT=reports/dashboard.html k6 run tests/ecommerce.test.js"
+  }
+}
